@@ -46,3 +46,15 @@ licenseJSON = lisenceCheck.json() # Convert retrieved data to json format
 print(licenseJSON) # Print Retrieved License data associated with the key
 print(licenseJSON['inventory_item']['item']['id']) #Print product ID associated with the License Key
 ```
+
+## Use our requested data to Verify
+Now that we have all the data we need about the license key, we can use it to verify if its associated with our product!
+
+Here is a another example of how we can verify:
+```py
+product_id = 123456789 # This is to represent your product ID
+if product_id == int(licenseJSON['inventory_item']['item']['id']): #Compares the ID of the product associated with the short key, and the desired product's key
+    print("License is valid")
+else:
+    print("License is invalid")
+```
