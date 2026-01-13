@@ -5,7 +5,7 @@ To validate a license key, we need to do the following:
 - Retrieve the information associated with the License
 - Use the data retrieved to cross reference whether the key is valid and associated with the specified product.
 
-# Retrieve License ID.
+## Retrieve License ID.
 We can use the API endpoint [List Licenses](https://api.creators.jinxxy.com/v1/docs#tag/licenses/GET/licenses) to get the ID of the License.
 
 Here is a python example:
@@ -31,7 +31,7 @@ print(responseDat['results'][0]['id']) # Get ID from the data retrieved
 Now we have a variable, `responseDat`, that we can use to the information provided to retrieve license information.
 
 
-#Retrieve License Information.
+## Retrieve License Information.
 We can use the API endpoint [GetLicense](https://api.creators.jinxxy.com/v1/docs#tag/licenses/GET/licenses/{id}) to get the license information required for verification.
 
 Here is a python example:
