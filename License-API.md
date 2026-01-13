@@ -12,19 +12,19 @@ Here is a python example:
 ```py
 import requests
 
-license_key = 'yourKey'
+license_key = 'yourKey' #This should be your license key
 
 data = requests.get(
-    "https://api.creators.jinxxy.com/v1/licenses",
+    "https://api.creators.jinxxy.com/v1/licenses", #Specified endpoint for license retrieval.
     headers={
-    "x-api-key": "your_api_key"
+    "x-api-key": "your_api_key" #Enter your JINXXY API key in this field.
     },
     params={
-    "short_key": f"{license_key}",
+    "short_key": f"{license_key}", # Makes it so that the data associated with the key provided is retrieved.
     }
     
 )
 responseDat = data.json()
-print(responseDat['results'][0]['id'])
+print(responseDat['results'][0]['id']) # Get ID from the data retrieved
 
 ```
