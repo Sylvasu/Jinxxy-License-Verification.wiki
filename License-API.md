@@ -28,3 +28,8 @@ responseDat = data.json()
 print(responseDat['results'][0]['id']) # Get ID from the data retrieved
 
 ```
+Now we have a variable, `responseDat`, that we can use to the information provided to retrieve license information.
+
+
+#Retrieve License Information.
+We can use the API endpoint [GetLicense](https://api.creators.jinxxy.com/v1/docs#tag/licenses/GET/licenses/{id})
