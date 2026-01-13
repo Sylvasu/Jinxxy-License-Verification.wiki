@@ -32,4 +32,17 @@ Now we have a variable, `responseDat`, that we can use to the information provid
 
 
 #Retrieve License Information.
-We can use the API endpoint [GetLicense](https://api.creators.jinxxy.com/v1/docs#tag/licenses/GET/licenses/{id})
+We can use the API endpoint [GetLicense](https://api.creators.jinxxy.com/v1/docs#tag/licenses/GET/licenses/{id}) to get the license information required for verification.
+
+Here is a python example:
+```py
+lisenceCheck = requests.get(
+    f"https://api.creators.jinxxy.com/v1/licenses/{responseDat['results'][0]['id']}", # Send request with License ID we got in the previous step
+    headers={
+    "x-api-key": f"your_api_key" # Replace this with your Jinxxy API key
+    }
+)
+licenseJSON = lisenceCheck.json() # Convert retrieved data to json format
+print(licenseJSON) # Print Retrieved License data associated with the key
+print(licenseJSON['inventory_item']['item']['id']) #Print product ID associated with the License Key
+```
