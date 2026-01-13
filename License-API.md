@@ -58,3 +58,7 @@ if product_id == int(licenseJSON['inventory_item']['item']['id']): #Compares the
 else:
     print("License is invalid")
 ```
+
+I hope this helps! It took me a while to figure out, because the API docs aren't the most clear. Hope this makes it more clear for everyone else.
+
+You can see fully working [examples](https://github.com/Sylvasu/Jinxxy-License-Verification/tree/main/Examples) of verification as a python script and a discord bot. 
