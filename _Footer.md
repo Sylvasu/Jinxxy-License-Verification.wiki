@@ -1,0 +1,1 @@
+https://www.cup0tea.online | This repository is available for all to use under the conditions of the MIT license defined [here](https://github.com/Sylvasu/Jinxxy-License-Verification/blob/main/LICENSE)
